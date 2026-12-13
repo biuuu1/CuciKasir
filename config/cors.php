@@ -12,6 +12,8 @@ return [
 
     'allowed_origins_patterns' => [
         '#^https://kasir-cuci-[a-z0-9-]+-biu18\.vercel\.app$#',
+        '#^http://localhost(:\d+)?$#',
+        '#^http://127\.0\.0\.1(:\d+)?$#',
     ],
 
     'allowed_headers' => ['*'],
